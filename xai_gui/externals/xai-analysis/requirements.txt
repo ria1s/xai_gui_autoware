@@ -1,0 +1,12 @@
+torch
+torchvision
+marimo
+tqdm
+captum
+polars
+altair
+opencv-python
+rosbags
+pyarrow
+pandas
+ultralytics

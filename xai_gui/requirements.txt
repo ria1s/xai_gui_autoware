@@ -1,0 +1,5 @@
+numpy
+pyserial
+networkx
+Shapely
+pygame
